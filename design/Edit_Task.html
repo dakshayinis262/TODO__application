@@ -1,0 +1,366 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Task — Smart Task Manager</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="480e3dfbf6d389f1===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'lavender-tint': '#EBDDFF',
+        'on-lavender-tint': '#250059',
+        'light-primary': '#5300B7',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6D28D9',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#6A509D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EBDDFF',
+        'light-on-secondary-container': '#250059',
+        'light-tertiary': '#6B3000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBC8',
+        'light-on-tertiary-container': '#321300',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#FEF7FF',
+        'light-on-background': '#1D1A24',
+        'light-surface': '#FEF7FF',
+        'light-surface-dim': '#DFD7E5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F1FF',
+        'light-surface-container': '#F3EBF9',
+        'light-surface-container-high': '#EDE5F3',
+        'light-surface-container-highest': '#E8E0EE',
+        'light-on-surface': '#1D1A24',
+        'light-surface-variant': '#E9DFF4',
+        'light-on-surface-variant': '#4A4455',
+        'light-outline': '#7B7486',
+        'light-outline-variant': '#CCC3D7',
+        'light-inverse-surface': '#332F39',
+        'light-inverse-on-surface': '#F6EEFC',
+        'light-inverse-primary': '#D3BBFF',
+        'dark-primary': '#D3BBFF',
+        'dark-on-primary': '#3F008D',
+        'dark-primary-container': '#6D28D9',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#D3BBFF',
+        'dark-on-secondary': '#3A206B',
+        'dark-secondary-container': '#523883',
+        'dark-on-secondary-container': '#EBDDFF',
+        'dark-tertiary': '#FFB68B',
+        'dark-on-tertiary': '#522300',
+        'dark-tertiary-container': '#743400',
+        'dark-on-tertiary-container': '#FFDBC8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15121B',
+        'dark-on-background': '#E8E0EE',
+        'dark-surface': '#15121B',
+        'dark-surface-dim': '#15121B',
+        'dark-surface-bright': '#3C3742',
+        'dark-surface-container-lowest': '#100D16',
+        'dark-surface-container-low': '#1D1A24',
+        'dark-surface-container': '#221E28',
+        'dark-surface-container-high': '#2C2833',
+        'dark-surface-container-highest': '#37333E',
+        'dark-on-surface': '#E8E0EE',
+        'dark-surface-variant': '#4A4455',
+        'dark-on-surface-variant': '#CCC3D7',
+        'dark-outline': '#958DA1',
+        'dark-outline-variant': '#4A4455',
+        'dark-inverse-surface': '#E8E0EE',
+        'dark-inverse-on-surface': '#332F39',
+        'dark-inverse-primary': '#7331DF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Mobile Header -->
+    <header class="lg:hidden flex items-center justify-between px-md py-sm bg-light-surface-container-lowest border-b border-light-outline-variant/60 sticky top-0 z-30">
+      <div class="flex items-center gap-sm">
+        <div class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]">school</span>
+        </div>
+        <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Smart Task Manager</span>
+      </div>
+      <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" class="w-10 h-10 rounded-full flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container-high">
+        <span class="material-symbols-outlined text-[22px]">menu</span>
+      </button>
+    </header>
+
+    <div id="sidebar-backdrop" class="hidden fixed inset-0 bg-light-inverse-surface/40 z-40 lg:hidden"></div>
+
+    <!-- Sidebar Navigation -->
+    <aside id="app-sidebar" class="fixed lg:static inset-y-0 left-0 z-50 w-[260px] shrink-0 min-h-screen bg-light-surface-container-lowest border-r border-light-outline-variant/60 flex flex-col justify-between p-lg -translate-x-full lg:translate-x-0 transition-transform duration-surface-enter ease-surface-enter">
+      <div class="flex flex-col gap-xl">
+        <div class="flex items-center justify-between gap-sm">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-sm">
+            <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shadow-sm">
+              <span class="material-symbols-outlined text-[22px]">school</span>
+            </div>
+            <div>
+              <span class="block font-headline text-title-md text-light-on-surface leading-tight" data-design-text-token="title-md">Smart Task</span>
+              <span class="block text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Student Workspace</span>
+            </div>
+          </a>
+          <button id="close-menu-btn" type="button" aria-label="Close navigation menu" class="lg:hidden w-8 h-8 rounded-full flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container-high">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+          </button>
+        </div>
+
+        <nav aria-label="Main navigation" class="flex flex-col gap-xs">
+          <a href="../dashboard/Dashboard.html" class="flex items-center justify-between px-md py-sm rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-sm">
+              <span class="material-symbols-outlined text-[20px]">dashboard</span>
+              <span data-design-text-token="label-lg">Dashboard</span>
+            </span>
+          </a>
+          <a href="../tasks/TaskManagement.html" aria-current="page" class="flex items-center justify-between px-md py-sm rounded-md bg-lavender-tint text-on-lavender-tint font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-sm">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">check_box</span>
+              <span data-design-text-token="label-lg">Tasks</span>
+            </span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center min-w-[24px] h-6 px-xs rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant/40 font-mono tabular-nums">
+              <span class="text-label-md" data-design-text-token="label-md">12</span>
+            </span>
+          </a>
+          <a href="../add-task/AddTask.html" class="flex items-center justify-between px-md py-sm rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-sm">
+              <span class="material-symbols-outlined text-[20px]">add_circle</span>
+              <span data-design-text-token="label-lg">Add Task</span>
+            </span>
+          </a>
+          <a href="../settings/Settings.html" class="flex items-center justify-between px-md py-sm rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-sm">
+              <span class="material-symbols-outlined text-[20px]">settings</span>
+              <span data-design-text-token="label-lg">Settings</span>
+            </span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="pt-lg border-t border-light-outline-variant/60 flex items-center gap-sm">
+        <div class="w-10 h-10 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center font-label text-label-lg shrink-0" data-design-text-token="label-lg">MP</div>
+        <div class="min-w-0">
+          <p class="font-label text-label-lg text-light-on-surface truncate" data-design-text-token="label-lg">Maya Patel</p>
+          <p class="text-body-sm text-light-on-surface-variant truncate" data-design-text-token="body-sm">Computer Science • Junior</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 min-w-0 p-md md:p-xl max-w-4xl mx-auto w-full flex flex-col gap-lg">
+      <header class="flex items-center gap-md">
+        <a href="../task-details/TaskDetails.html" aria-label="Back to Task Details" class="w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant/60 flex items-center justify-center text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+        </a>
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Edit Task</h1>
+          <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Modify task details, priority, or deadline below.</p>
+        </div>
+      </header>
+
+      <!-- Success Banner -->
+      <div id="update-toast" class="hidden items-center justify-between gap-md p-md rounded-md bg-success-container text-on-success-container border border-success/30" role="status">
+        <div class="flex items-center gap-sm">
+          <span class="material-symbols-outlined text-[20px]">check_circle</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Task updated successfully!</span>
+        </div>
+        <a href="../task-details/TaskDetails.html" class="font-label text-label-md underline" data-design-text-token="label-md">View Task Details</a>
+      </div>
+
+      <!-- Edit Task Form Card -->
+      <form id="edit-task-form" novalidate class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-lg md:p-xl shadow-[0_2px_10px_-2px_rgba(83,0,183,0.06)] flex flex-col gap-lg">
+        <!-- Task Title -->
+        <label class="flex flex-col gap-xs">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Task Title <span class="text-light-error">*</span></span>
+          <input id="edit-title" type="text" value="Organic Chemistry Lab Report" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-md py-sm text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+          <span id="edit-title-error" role="alert" class="hidden text-body-sm text-light-error flex items-center gap-xs" data-design-text-token="body-sm">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">error</span>
+            Task title cannot be empty.
+          </span>
+        </label>
+
+        <!-- Task Description -->
+        <label class="flex flex-col gap-xs">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Task Description</span>
+          <textarea id="edit-desc" rows="4" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-md py-sm text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">Finalize titration calculations, plot standard curve in Excel, and upload final PDF to Canvas before 5:00 PM.</textarea>
+        </label>
+
+        <!-- Due Date & Category -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+          <label class="flex flex-col gap-xs">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Due Date <span class="text-light-error">*</span></span>
+            <input id="edit-due" type="date" value="2026-12-03" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-md py-sm text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-xs">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Category</span>
+            <select id="edit-category" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-md py-sm text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+              <option value="Academic" selected>Academic</option>
+              <option value="Personal">Personal</option>
+              <option value="Projects">Projects</option>
+              <option value="Exams">Exams</option>
+            </select>
+          </label>
+        </div>
+
+        <!-- Priority & Status -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+          <fieldset class="flex flex-col gap-xs">
+            <legend class="font-label text-label-md text-light-on-surface mb-xs" data-design-text-token="label-md">Priority</legend>
+            <div class="grid grid-cols-3 gap-sm">
+              <label class="cursor-pointer">
+                <input type="radio" name="priority" value="High" checked class="peer sr-only">
+                <span class="flex items-center justify-center py-sm px-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface peer-checked:border-light-error peer-checked:bg-light-error-container peer-checked:text-light-on-error-container font-label transition-colors duration-state-change">High</span>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="priority" value="Medium" class="peer sr-only">
+                <span class="flex items-center justify-center py-sm px-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface peer-checked:border-warning peer-checked:bg-warning-container peer-checked:text-on-warning-container font-label transition-colors duration-state-change">Medium</span>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="priority" value="Low" class="peer sr-only">
+                <span class="flex items-center justify-center py-sm px-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface peer-checked:border-light-primary peer-checked:bg-lavender-tint peer-checked:text-on-lavender-tint font-label transition-colors duration-state-change">Low</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <label class="flex flex-col gap-xs">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Status</span>
+            <select id="edit-status" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-md py-sm text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+              <option value="Pending" selected>Pending</option>
+              <option value="Completed">Completed</option>
+            </select>
+          </label>
+        </div>
+
+        <!-- Actions -->
+        <footer class="flex flex-wrap items-center justify-end gap-md pt-md border-t border-light-outline-variant/60">
+          <a href="../task-details/TaskDetails.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-lg py-sm rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Cancel</a>
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm px-lg py-sm rounded bg-light-primary text-light-on-primary shadow-sm hover:bg-light-primary-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check</span>
+            <span data-design-text-token="label-lg">Update Task</span>
+          </button>
+        </footer>
+      </form>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const sidebar = document.getElementById('app-sidebar');
+      const backdrop = document.getElementById('sidebar-backdrop');
+      document.getElementById('mobile-menu-btn')?.addEventListener('click', () => {
+        sidebar.classList.remove('-translate-x-full');
+        backdrop.classList.remove('hidden');
+      });
+      const closeDrawer = () => {
+        sidebar.classList.add('-translate-x-full');
+        backdrop.classList.add('hidden');
+      };
+      document.getElementById('close-menu-btn')?.addEventListener('click', closeDrawer);
+      backdrop?.addEventListener('click', closeDrawer);
+
+      const form = document.getElementById('edit-task-form');
+      const titleInput = document.getElementById('edit-title');
+      const titleError = document.getElementById('edit-title-error');
+      const updateToast = document.getElementById('update-toast');
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!titleInput.value.trim()) {
+          titleError.classList.remove('hidden');
+          titleInput.setAttribute('aria-invalid', 'true');
+          titleInput.classList.add('border-light-error');
+          return;
+        }
+        titleError.classList.add('hidden');
+        titleInput.removeAttribute('aria-invalid');
+        titleInput.classList.remove('border-light-error');
+        updateToast.classList.remove('hidden');
+        updateToast.classList.add('flex');
+      });
+    })();
+  </script>
+
+
+</body></html>
